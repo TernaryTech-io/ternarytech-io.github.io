@@ -1,0 +1,14 @@
+title: TernaryTech
+description: Documentation and project pages for TernaryTech
+baseurl: ""
+url: "https://ternarytech-io.github.io"
+
+theme: minima
+
+nav_pages:
+  - title: Home
+    url: /
+  - title: Docs
+    url: /docs/
+
+markdown: kramdown
